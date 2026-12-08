@@ -15,16 +15,25 @@ posição, data da prova e indicativo de conclusão.
 
 ## Estado atual
 
-O projeto encontra-se na **Etapa A – Extração**. Nesta etapa, o notebook importa
-a biblioteca pandas, lê o CSV original com separador `;`, codificação `utf-8` e
-`low_memory=False`, armazena os dados em um DataFrame e exibe a quantidade de
-registros carregados.
+O projeto possui as **Etapas A – Extração**, **B – Inspeção dos dados** e
+**C – Limpeza dos dados** implementadas.
 
-As etapas seguintes do processo de ETL ainda serão desenvolvidas.
+- **Etapa A – Extração:** importa a biblioteca pandas, lê o CSV original com
+  separador `;`, codificação `utf-8` e `low_memory=False`, armazena os dados em
+  um DataFrame e exibe a quantidade de registros carregados.
+- **Etapa B – Inspeção dos dados:** apresenta a base completa, amostras com
+  `head()`, `tail()` e `sample()`, dimensões, nomes das colunas, estrutura,
+  estatísticas descritivas e contagem de valores ausentes.
+- **Etapa C – Limpeza dos dados:** cria uma cópia da base original, remove
+  duplicidades integrais e por `id_inscricao`, demonstra `dropna()` em uma cópia
+  auxiliar e remove registros sem os campos essenciais `nome_atleta`,
+  `categoria_prova` e `data_prova`.
+
+As etapas seguintes do processo de ETL ainda estão pendentes.
 
 ## Arquivos
 
-- `dados_etl.ipynb` — notebook com a Etapa A – Extração;
+- `dados_etl.ipynb` — notebook com as Etapas A, B e C;
 - `dados/corridas_original.csv` — base de dados original de corridas.
 
 ## Como executar
