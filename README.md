@@ -29,9 +29,9 @@ carregamento dos dados.
   auxiliar e remove registros sem os campos essenciais `nome_atleta`,
   `categoria_prova` e `data_prova`.
 - **Etapa D – Transformação e padronização:** remove espaços e padroniza textos,
-  converte colunas numéricas e datas, normaliza categorias com `replace()`, cria
-  o grupo de prova com `map()`, calcula o prêmio com bônus e limite e cria a
-  diferença entre tempo real e meta.
+  padroniza distâncias, converte colunas numéricas e datas, normaliza categorias
+  com `replace()`, cria o grupo de prova com `map()`, calcula o prêmio com bônus
+  e limite e cria a diferença entre tempo real e meta.
 - **Etapa E – Seleção e filtragem:** seleciona uma ou várias colunas, filtra por
   idade, posição e conclusão e combina condições com `&` e `|`.
 - **Etapa F – Ordenação:** ordena os registros por nome, por prêmio e por grupo
