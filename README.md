@@ -29,9 +29,10 @@ carregamento dos dados.
   auxiliar e remove registros sem os campos essenciais `nome_atleta`,
   `categoria_prova` e `data_prova`.
 - **Etapa D – Transformação e padronização:** remove espaços e padroniza textos,
-  padroniza distâncias, converte colunas numéricas e datas, normaliza categorias
-  com `replace()`, cria o grupo de prova com `map()`, calcula o prêmio com bônus
-  e limite e cria a diferença entre tempo real e meta.
+  converte colunas numéricas e datas, padroniza `distancia_km` para `Float64`
+  (ponto, vírgula decimal e sufixo `km`), normaliza categorias com `replace()`,
+  cria o grupo de prova com `map()`, calcula o prêmio com bônus e limite e cria a
+  diferença entre tempo real e meta.
 - **Etapa E – Seleção e filtragem:** seleciona uma ou várias colunas, filtra por
   idade, posição e conclusão e combina condições com `&` e `|`.
 - **Etapa F – Ordenação:** ordena os registros por nome, por prêmio e por grupo
@@ -49,6 +50,9 @@ O processo de ETL está completo.
 - `dados/corridas_original.csv` — base de dados original de corridas;
 - `dados/corridas_final.csv` — base final completa após o processo de ETL;
 - `dados/corridas_trail.csv` — subconjunto com os registros do grupo Trail.
+
+Os arquivos finais são gravados com separador `;`, codificação UTF-8 e sem a
+coluna de índice; a coluna `distancia_km` é numérica.
 
 ## Como executar
 
