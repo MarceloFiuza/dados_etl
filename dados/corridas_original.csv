@@ -1,0 +1,43 @@
+id_inscricao;nome_atleta;cidade;categoria_prova;distancia_km;tempo_real_min;tempo_meta_min;valor_premio_base;idade;posicao;data_prova;concluiu
+1001; Ana Clara Souza ;Lavras;Corrida de Rua 5 km;5.0;24.75;23.50;800.00;29;4;16/03/2025;Sim
+1002;Bruno Martins; belo horizonte ;corrida de rua 5km;5,0;22.10;22.00;800,00;34;2;16/03/2025;S
+1003;CARLA MENDES;São Paulo;CORRIDA DE RUA 5 KM;5.0;21.45;21.00;800.00;27;1;2025-03-16;true
+1004;Diego Ramos;Curitiba;5K Rua;5.0;26,80;25.00;800.00;41;7;16-03-2025;Sim
+1005;Helena Prado;Lavras;Corrida de Rua 10 km;10.0;52.30;50.00;1500.00;31;9;16/03/2025;Sim
+1005;Helena Prado;Lavras;Corrida de Rua 10 km;10.0;50.95;50.00;1500.00;31;6;16/03/2025;Sim
+1006;Igor Fernandes;Porto Alegre;corrida de rua 10km;10,0;48.90;47.50;1500,00;26;3;31/02/2025;S
+1007;Juliana Alves ;Recife;Corrida de Rua 10 km;10.0;;53.00;1500.00;38;DNF;16/03/2025;Não
+1008;Lucas Teixeira;Goiânia;10K RUA;10.0;46,15;45.00;1500.00;24;1;2025-03-16;Sim
+1009;Marina Costa;Florianópolis;corrida de rua de 5 km;5.0;25.30;24.00;800.00;33;5;16/03/2025;S
+1010;Nelson Ribeiro;Campinas;Corrida Rua 5 Km;5.0;28.40;27.50;800.00;45;12;16/03/2025;S
+1011;Olívia Nunes; Uberlândia;Trail 12 km;12.0;68.20;65.00;1200.00;30;2;13/04/2025;Sim
+1012;Paulo Vieira;Juiz de Fora;trail de 12 km;12,0;72.50;70.00;1200,00;trinta e seis;5;13/04/2025;S
+1013;Queila Santos;Vitória;TRAIL 12KM;12.0;64.10;63.00;1200.00;28;1;13/04/2025;true
+1014;;Brasília;Trilha 12 km;12.0;79.80;75.00;1200.00;42;9;13/04/2025;Sim
+1015;Sofia Barros;Salvador;Trail 12km;12 km;85.40;80.00;1200.00;39;15;13-04-2025;S
+1016;Tiago Moura;Londrina;Corrida de Rua 5 km;5.0;23.90;23.00;600.00;25;2;10/05/2025;Sim
+1017;Ursula Pires;Maringá;corrida de rua 5km;5,0;27,60;26.50;600.00;37;9;10/05/2025;S
+1018;Vitor Hugo Almeida;Ribeirão Preto;CORRIDA DE RUA 5 KM;5.0;20.80;21.00;600.00;22;1;2025-05-10;true
+1019;Wanda Reis;Sorocaba;5K Rua;5.0;;29.00;600.00;48;;10/05/2025;false
+1020;Xavier Gomes;Niterói; Corrida de Rua 10 km ;10.0;49.40;48.00;1000.00;35;4;10/05/2025;Sim
+1021;Yara Cardoso;Ouro Preto;corrida de rua 10km;10,0;51.10;cinquenta;1000.00;29;7;10/05/2025;S
+1022;ZECA MOREIRA;Lavras;10K RUA;10.0;44,65;44.00;1000.00;27;1;2025/05/10;Sim
+1023;Alice Fonseca;Belo Horizonte;Trail 12 km;12.0;70.30;68.00;900.00;32;3;08/06/2025;true
+1024;Bernardo Rocha;são paulo;trail de 12 km;12,0;75.90;72.00;900.00;40;7;08/06/2025;S
+1025;Camila Duarte;Curitiba;TRAIL 12KM;12.0;66.45;66.00;900.00;26;segundo;08/06/2025;Sim
+1026;Daniel Azevedo;Porto Alegre;Trilha 12 km;12.0;;78.00;900.00;44;;08/06/2025;N
+1027;Elisa Freitas;Recife;;12,0;88.70;82.00;900.00;35;19;08/06/2025;Sim
+1028;Felipe Braga;Goiânia;Corrida de Rua 5 km;5.0;22.85;22.50;500.00;23;1;21/09/2025;Sim
+1029;Gabriela Luz;Florianópolis;corrida de rua 5km;5,0;26.40;25.00;500.00;31;6;21/09/2025;
+1030;Henrique Sá;Campinas;CORRIDA DE RUA 5 KM;5.0;24.10;24.00;500.00;28;3;21/09/2025;true
+1031;Isabela Nogueira;Uberlândia;5K Rua;5.0;29.70;28.00;500.00;36;11;21/09/25;Sim
+1032;João Pedro Melo;Juiz de Fora;Corrida de Rua 10 km;10.0;47.80;46.00;700.00;25;2;12/10/2025;S
+1033;karina lopes;Vitória;corrida de rua 10km;10,0;53,60;51.00;700.00;34;9;;Sim
+1034;Leandro Prado;Brasília;10K RUA;10.0;45.30;44.50;700.00;29;1;12/10/2025;true
+1035;Mônica Salles;Salvador;Corrida Rua 10 Km;10.0;58.20;55.00;700.00;43;15;12/10/2025;S
+1036;Natália Campos;Londrina;Trail 12 km;12.0;73.40;70.00;1100.00;30;2;16/11/2025;Sim
+1037;Otávio Bezerra;Maringá;trail de 12 km;12,0;69.90;67.00;1100,00;27;1;16/11/2025;S
+1038;Patrícia Farias;Ribeirão Preto;TRAIL 12KM;12.0;80.60;76.00;R$ 1.100,00;38;8;16/11/2025;Sim
+1039;Caio Rezende;SOROCABA;Corrida de Rua 10 km;10.0;43.20;43.50;20000.00;28;1;07/12/2025;Sim
+1040;Renata Braga;Niterói;corrida de rua 10km;10,0;48.10;47.00;16000,00;33;3;07/12/2025;true
+1003;CARLA MENDES;São Paulo;CORRIDA DE RUA 5 KM;5.0;21.45;21.00;800.00;27;1;2025-03-16;true
