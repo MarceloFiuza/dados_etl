@@ -15,9 +15,8 @@ posição, data da prova e indicativo de conclusão.
 
 ## Estado atual
 
-O projeto possui as **Etapas A – Extração**, **B – Inspeção dos dados**,
-**C – Limpeza dos dados**, **D – Transformação e padronização**,
-**E – Seleção e filtragem** e **F – Ordenação** implementadas.
+O projeto possui as **Etapas A a H** implementadas, desde a extração até o
+carregamento dos dados.
 
 - **Etapa A – Extração:** importa a biblioteca pandas, lê o CSV original com
   separador `;`, codificação `utf-8` e `low_memory=False`, armazena os dados em
@@ -37,13 +36,19 @@ O projeto possui as **Etapas A – Extração**, **B – Inspeção dos dados**,
   idade, posição e conclusão e combina condições com `&` e `|`.
 - **Etapa F – Ordenação:** ordena os registros por nome, por prêmio e por grupo
   e tempo, em sentidos crescentes e decrescentes.
+- **Etapa G – Agrupamento e agregação:** conta registros por grupo, soma idades
+  e calcula médias e outras agregações por categoria.
+- **Etapa H – Índice e carregamento:** reconstrói o índice e exporta a base final
+  completa e o subconjunto do grupo Trail.
 
-As Etapas G e H do processo de ETL ainda estão pendentes.
+O processo de ETL está completo.
 
 ## Arquivos
 
-- `dados_etl.ipynb` — notebook com as Etapas A, B, C, D, E e F;
-- `dados/corridas_original.csv` — base de dados original de corridas.
+- `dados_etl.ipynb` — notebook com as Etapas A a H;
+- `dados/corridas_original.csv` — base de dados original de corridas;
+- `dados/corridas_final.csv` — base final completa após o processo de ETL;
+- `dados/corridas_trail.csv` — subconjunto com os registros do grupo Trail.
 
 ## Como executar
 
