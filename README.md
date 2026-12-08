@@ -16,8 +16,8 @@ posição, data da prova e indicativo de conclusão.
 ## Estado atual
 
 O projeto possui as **Etapas A – Extração**, **B – Inspeção dos dados**,
-**C – Limpeza dos dados**, **D – Transformação e padronização** e
-**E – Seleção e filtragem** implementadas.
+**C – Limpeza dos dados**, **D – Transformação e padronização**,
+**E – Seleção e filtragem** e **F – Ordenação** implementadas.
 
 - **Etapa A – Extração:** importa a biblioteca pandas, lê o CSV original com
   separador `;`, codificação `utf-8` e `low_memory=False`, armazena os dados em
@@ -35,12 +35,14 @@ O projeto possui as **Etapas A – Extração**, **B – Inspeção dos dados**,
   diferença entre tempo real e meta.
 - **Etapa E – Seleção e filtragem:** seleciona uma ou várias colunas, filtra por
   idade, posição e conclusão e combina condições com `&` e `|`.
+- **Etapa F – Ordenação:** ordena os registros por nome, por prêmio e por grupo
+  e tempo, em sentidos crescentes e decrescentes.
 
-As Etapas F a H do processo de ETL ainda estão pendentes.
+As Etapas G e H do processo de ETL ainda estão pendentes.
 
 ## Arquivos
 
-- `dados_etl.ipynb` — notebook com as Etapas A, B, C, D e E;
+- `dados_etl.ipynb` — notebook com as Etapas A, B, C, D, E e F;
 - `dados/corridas_original.csv` — base de dados original de corridas.
 
 ## Como executar
