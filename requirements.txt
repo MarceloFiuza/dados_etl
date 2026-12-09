@@ -1,0 +1,3 @@
+# Dependências necessárias para executar o notebook dados_etl.ipynb
+pandas>=2.0
+ipykernel>=6.0

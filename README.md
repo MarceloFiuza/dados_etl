@@ -105,6 +105,7 @@ original e os arquivos gerados.
 ## Arquivos
 
 - `dados_etl.ipynb` — notebook com as Etapas A a H;
+- `requirements.txt` — dependências necessárias para executar o notebook;
 - `dados/corridas_original.csv` — base de dados original de corridas;
 - `dados/corridas_final.csv` — base final completa após o processo de ETL;
 - `dados/corridas_trail.csv` — subconjunto com os registros do grupo Trail.
@@ -114,15 +115,27 @@ coluna de índice; a coluna `distancia_km` é numérica.
 
 ## Como executar
 
+### Pré-requisitos
+
+- Python 3.10 ou superior instalado.
+- VS Code com as extensões **Python** e **Jupyter** instaladas.
+
 ### 1. Criar o ambiente virtual
 
-Na raiz do projeto, execute:
+Na raiz do projeto (a pasta que contém `dados_etl.ipynb` e a pasta `dados/`),
+execute:
 
 ```bash
 python3 -m venv .venv
 ```
 
-Ative o ambiente virtual:
+No Windows, use `python -m venv .venv` ou `py -m venv .venv`.
+
+A pasta `.venv/` já está listada no `.gitignore` e não deve ser versionada.
+
+### 2. Ativar o ambiente virtual
+
+No Linux ou macOS:
 
 ```bash
 source .venv/bin/activate
@@ -134,20 +147,42 @@ No Windows (PowerShell):
 .venv\Scripts\Activate.ps1
 ```
 
-### 2. Instalar as dependências
+Caso o PowerShell bloqueie a execução do script, use a opção do Prompt de
+Comando abaixo.
 
-```bash
-pip install pandas ipykernel
+No Windows (Prompt de Comando):
+
+```bat
+.venv\Scripts\activate.bat
 ```
 
-### 3. Abrir o notebook
+Com o ambiente ativado, o prompt exibe `(.venv)`. Os comandos `python` e `pip`
+passam a apontar para o Python do ambiente virtual.
 
-Abra o arquivo `dados_etl.ipynb` no VS Code. Na parte superior do notebook,
-selecione o kernel correspondente ao ambiente virtual do projeto
-(`.venv`). Caso ele não apareça automaticamente, instale o kernel com:
+### 3. Instalar as dependências
 
 ```bash
-python -m ipykernel install --user --name dados-etl --display-name "Python (.venv)"
+python -m pip install -r requirements.txt
 ```
 
-Depois, selecione o kernel `Python (.venv)` e execute as células em ordem.
+O arquivo `requirements.txt` instala `pandas` e `ipykernel` dentro da `.venv`.
+Não é necessário usar `sudo`, o `pip` do sistema nem `--break-system-packages`.
+
+### 4. Selecionar o kernel no VS Code
+
+1. Abra a pasta raiz do projeto no VS Code.
+2. Abra o arquivo `dados_etl.ipynb`.
+3. No canto superior direito do notebook, clique em **Select Kernel** (ou
+   **Selecionar Kernel**).
+4. Escolha **Python Environments** e selecione o interpretador da `.venv`
+   (`.venv/bin/python` no Linux/macOS ou `.venv\Scripts\python.exe` no Windows).
+5. Se a `.venv` não aparecer, pressione `Ctrl+Shift+P`, execute
+   **Python: Select Interpreter**, escolha o interpretador da `.venv` e repita
+   o passo 3. Confirme também que as extensões Python e Jupyter estão
+   instaladas e recarregue a janela se necessário.
+
+Não é necessário executar `ipykernel install`: o VS Code usa diretamente o
+interpretador da `.venv` selecionado.
+
+Execute as células em ordem. O notebook lê e grava os arquivos em `dados/`,
+com caminhos relativos à raiz do projeto.
